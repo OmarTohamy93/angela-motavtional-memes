@@ -1,0 +1,26 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+
+.container {
+    width: 80%;
+    margin: 100px auto;
+}
+
+img {
+    width: 100%;
+    border: solid 5px white;
+    display: block;
+}
+
+.title {
+    font-family: "Libre Baskerville", serif;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.meme {
+    text-align: center;
+}
